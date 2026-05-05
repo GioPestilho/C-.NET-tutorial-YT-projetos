@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C# \u0026 .NET\\Pedra_Papel_Tesoura\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{988C80DE-701F-4514-939C-32DD036982B6}|Pedra_Papel_Tesoura.csproj|d:\\c# \u0026 .net\\pedra_papel_tesoura\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{988C80DE-701F-4514-939C-32DD036982B6}|Pedra_Papel_Tesoura.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{988C80DE-701F-4514-939C-32DD036982B6}|Pedra_Papel_Tesoura.csproj|d:\\c# \u0026 .net\\pedra_papel_tesoura\\cpu_choice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{988C80DE-701F-4514-939C-32DD036982B6}|Pedra_Papel_Tesoura.csproj|solutionrelative:cpu_choice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CPU_choice.cs",
+              "DocumentMoniker": "D:\\C# \u0026 .NET\\Pedra_Papel_Tesoura\\CPU_choice.cs",
+              "RelativeDocumentMoniker": "CPU_choice.cs",
+              "ToolTip": "D:\\C# \u0026 .NET\\Pedra_Papel_Tesoura\\CPU_choice.cs",
+              "RelativeToolTip": "CPU_choice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T18:40:40.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C# \u0026 .NET\\Pedra_Papel_Tesoura\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\C# \u0026 .NET\\Pedra_Papel_Tesoura\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowCUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T18:36:20.422Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

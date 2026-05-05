@@ -1,0 +1,14 @@
+D:\C# & .NET\Aula25\bin\Debug\net10.0\Aula25.exe
+D:\C# & .NET\Aula25\bin\Debug\net10.0\Aula25.deps.json
+D:\C# & .NET\Aula25\bin\Debug\net10.0\Aula25.runtimeconfig.json
+D:\C# & .NET\Aula25\bin\Debug\net10.0\Aula25.dll
+D:\C# & .NET\Aula25\bin\Debug\net10.0\Aula25.pdb
+D:\C# & .NET\Aula25\obj\Debug\net10.0\Aula25.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# & .NET\Aula25\obj\Debug\net10.0\Aula25.AssemblyInfoInputs.cache
+D:\C# & .NET\Aula25\obj\Debug\net10.0\Aula25.AssemblyInfo.cs
+D:\C# & .NET\Aula25\obj\Debug\net10.0\Aula25.csproj.CoreCompileInputs.cache
+D:\C# & .NET\Aula25\obj\Debug\net10.0\Aula25.dll
+D:\C# & .NET\Aula25\obj\Debug\net10.0\refint\Aula25.dll
+D:\C# & .NET\Aula25\obj\Debug\net10.0\Aula25.pdb
+D:\C# & .NET\Aula25\obj\Debug\net10.0\Aula25.genruntimeconfig.cache
+D:\C# & .NET\Aula25\obj\Debug\net10.0\ref\Aula25.dll

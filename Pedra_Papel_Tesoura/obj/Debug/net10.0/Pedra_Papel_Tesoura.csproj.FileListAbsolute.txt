@@ -1,0 +1,14 @@
+D:\C# & .NET\Pedra_Papel_Tesoura\bin\Debug\net10.0\Pedra_Papel_Tesoura.exe
+D:\C# & .NET\Pedra_Papel_Tesoura\bin\Debug\net10.0\Pedra_Papel_Tesoura.deps.json
+D:\C# & .NET\Pedra_Papel_Tesoura\bin\Debug\net10.0\Pedra_Papel_Tesoura.runtimeconfig.json
+D:\C# & .NET\Pedra_Papel_Tesoura\bin\Debug\net10.0\Pedra_Papel_Tesoura.dll
+D:\C# & .NET\Pedra_Papel_Tesoura\bin\Debug\net10.0\Pedra_Papel_Tesoura.pdb
+D:\C# & .NET\Pedra_Papel_Tesoura\obj\Debug\net10.0\Pedra_Papel_Tesoura.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# & .NET\Pedra_Papel_Tesoura\obj\Debug\net10.0\Pedra_Papel_Tesoura.AssemblyInfoInputs.cache
+D:\C# & .NET\Pedra_Papel_Tesoura\obj\Debug\net10.0\Pedra_Papel_Tesoura.AssemblyInfo.cs
+D:\C# & .NET\Pedra_Papel_Tesoura\obj\Debug\net10.0\Pedra_Papel_Tesoura.csproj.CoreCompileInputs.cache
+D:\C# & .NET\Pedra_Papel_Tesoura\obj\Debug\net10.0\Pedra_Papel_Tesoura.dll
+D:\C# & .NET\Pedra_Papel_Tesoura\obj\Debug\net10.0\refint\Pedra_Papel_Tesoura.dll
+D:\C# & .NET\Pedra_Papel_Tesoura\obj\Debug\net10.0\Pedra_Papel_Tesoura.pdb
+D:\C# & .NET\Pedra_Papel_Tesoura\obj\Debug\net10.0\Pedra_Papel_Tesoura.genruntimeconfig.cache
+D:\C# & .NET\Pedra_Papel_Tesoura\obj\Debug\net10.0\ref\Pedra_Papel_Tesoura.dll

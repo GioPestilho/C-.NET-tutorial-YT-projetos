@@ -1,0 +1,14 @@
+D:\C# & .NET\Aula07\bin\Debug\net10.0\Aula07.exe
+D:\C# & .NET\Aula07\bin\Debug\net10.0\Aula07.deps.json
+D:\C# & .NET\Aula07\bin\Debug\net10.0\Aula07.runtimeconfig.json
+D:\C# & .NET\Aula07\bin\Debug\net10.0\Aula07.dll
+D:\C# & .NET\Aula07\bin\Debug\net10.0\Aula07.pdb
+D:\C# & .NET\Aula07\obj\Debug\net10.0\Aula07.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# & .NET\Aula07\obj\Debug\net10.0\Aula07.AssemblyInfoInputs.cache
+D:\C# & .NET\Aula07\obj\Debug\net10.0\Aula07.AssemblyInfo.cs
+D:\C# & .NET\Aula07\obj\Debug\net10.0\Aula07.csproj.CoreCompileInputs.cache
+D:\C# & .NET\Aula07\obj\Debug\net10.0\Aula07.dll
+D:\C# & .NET\Aula07\obj\Debug\net10.0\refint\Aula07.dll
+D:\C# & .NET\Aula07\obj\Debug\net10.0\Aula07.pdb
+D:\C# & .NET\Aula07\obj\Debug\net10.0\Aula07.genruntimeconfig.cache
+D:\C# & .NET\Aula07\obj\Debug\net10.0\ref\Aula07.dll
